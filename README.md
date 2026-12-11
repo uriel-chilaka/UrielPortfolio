@@ -8,18 +8,19 @@ My personal portfolio website: experience, projects, skills, education, and volu
 
 - HTML, CSS, and vanilla JavaScript (no build step)
 - Contact form powered by [Formspree](https://formspree.io)
-- Hosted on Cloudflare Pages
+- Hosted on Cloudflare (Workers static assets, configured in `wrangler.jsonc`)
 
 ## Project structure
 
 ```
-index.html      Page content
-styles.css      Design and layout
-script.js       Links, images, resume path, and contact form logic
-assets/images/  Photos, logos, and skill icons
+index.html         All page content, links, and image paths
+styles.css         Design and layout (tailwind.css is only a browser reset)
+script.js          Nav highlighting, contact form, footer year
+assets/images/     Photos, logos, and skill icons
+assets/documents/  Resume and certificate PDFs
 ```
 
-Most links and image paths are configured at the top of `script.js`.
+To change content, edit `index.html` directly. Keep images at about twice the size they are shown on the page so the site stays fast.
 
 ## Run locally
 

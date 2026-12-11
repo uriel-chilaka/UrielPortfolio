@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!doctype html>
 <html lang="en">
   <head>
@@ -10,6 +9,15 @@
     />
     <meta name="theme-color" content="#f7f5f0" />
     <title>Uriel Chilaka</title>
+    <link rel="canonical" href="https://urielchilaka.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://urielchilaka.com/" />
+    <meta property="og:title" content="Uriel Chilaka | Computer Engineering Student" />
+    <meta property="og:description" content="Computer Engineering student at Memorial University. Projects, professional experience, and volunteering." />
+    <meta property="og:image" content="https://urielchilaka.com/assets/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="assets/images/globe-favicon.svg" />
     <!-- Inter is loaded here so the page renders the same font on Windows and Mac. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -18,7 +26,7 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap"
     />
-    <!-- Compiled Tailwind reset. Edit styles.css for your design changes. -->
+    <!-- Tailwind's browser reset only. All design rules are in styles.css. -->
     <link rel="stylesheet" href="tailwind.css" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -32,8 +40,8 @@
           <a href="#experience">Experience</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
-          <a href="#education" class="nav-secondary">Education</a>
-          <a href="#volunteering" class="nav-secondary">Volunteering</a>
+          <a href="#education">Education</a>
+          <a href="#volunteering">Volunteering</a>
           <a href="#contact">Contact</a>
         </nav>
       </div>
@@ -51,47 +59,45 @@
             <!-- EDIT AVAILABILITY: optionally add a line such as which internship term you are looking for. -->
             <div class="actions">
               <a class="button primary" href="#projects">View my work</a>
-              <!-- The resume button appears here automatically once PORTFOLIO.resume is set in script.js. -->
-              <span id="resume-slot"></span>
+              <!-- Opens in the browser's PDF viewer, which shows a preview and a download button. -->
+              <a class="button" href="assets/documents/Uriel_Chilaka_Resume_2026.pdf" target="_blank" rel="noopener">View my resume</a>
               <a class="button quiet" href="#contact">Get in touch <span aria-hidden="true">→</span></a>
             </div>
             <div class="hero-socials" aria-label="Social profiles and email">
-              <button
-                type="button"
+              <a
                 class="social-circle"
-                data-social="github"
-                disabled
-                aria-label="GitHub, link not added yet"
+                href="https://github.com/uriel-chilaka"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Uriel on GitHub"
               >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" />
                 </svg>
-              </button>
-              <button
-                type="button"
+              </a>
+              <a
                 class="social-circle"
-                data-social="linkedin"
-                disabled
-                aria-label="LinkedIn, link not added yet"
+                href="https://www.linkedin.com/in/urielchilaka/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Uriel on LinkedIn"
               >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="3" y="9" width="4" height="12" rx=".5" />
                   <circle cx="5" cy="4" r="2" />
                   <path d="M11 21V9h4v2c1-3 6-3 6 2v8h-4v-7c0-2-2-2-2 0v7z" />
                 </svg>
-              </button>
-              <button
-                type="button"
+              </a>
+              <a
                 class="social-circle"
-                data-social="email"
-                disabled
-                aria-label="Email, link not added yet"
+                href="mailto:uchilaka@mun.ca"
+                aria-label="Email Uriel"
               >
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <rect x="2" y="4" width="20" height="16" rx="2" />
                   <path d="m2 5 10 8 10-8" />
                 </svg>
-              </button>
+              </a>
             </div>
           </div>
           <div class="hero-media">
@@ -137,7 +143,7 @@
         </div>
       </section>
 
-      <!-- EDIT EXPERIENCE: replace role titles, company names, dates, bullet points, and technology tags. Logo paths go in script.js. -->
+      <!-- EDIT EXPERIENCE: replace role titles, company names, dates, bullet points, and technology tags. -->
       <section id="experience" class="section">
         <div class="wrap">
           <div class="section-head">
@@ -146,9 +152,8 @@
           <div class="entries">
             <h3 class="group-label">Professional experience</h3>
 
-            <!-- TECHNICAL ROLE 1: set the company-one logo in script.js. -->
             <article class="entry">
-              <div class="entry-logo" data-company-logo="company-one" aria-label="Cenovus Energy logo"><span>CVE</span></div>
+              <div class="entry-logo"><img src="assets/images/logos/cve-logo.jpg" alt="Cenovus Energy logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
@@ -158,18 +163,17 @@
                   <p class="entry-date">Sep 2026 – Present</p>
                 </header>
                 <ul class="entry-points">
-                  <li>Developing a Training &amp; Competency application with Python, Plotly Dash, and SQLite that centralizes qualification tracking for 136 offshore employees and automates certification alerts, targeting an 80% reduction in weekly administrative work.</li>
-                  <li>Built a knowledge exploration platform indexing 555,000+ files across 1.8 TB.</li>
-                  <li>Developed a PDF-to-Excel automation tool that reduced document processing time by 75%.</li>
-                  <li>Supported Aspen IP.21 and Databricks ETL workflows for FPSO sensor data.</li>
+                  <li>Developed a Training &amp; Competency application using Python, Databricks Apps, and PostgreSQL to centralize offshore employee qualification tracking, automating certification alerts and reducing weekly Offshore Health &amp; Safety administrative work by 15%.</li>
+                  <li>Built an automated ELT pipeline using Python and Databricks CLI to ingest 20 years (2006–2026) of hourly offshore FPSO 6DOF motion data, cleaning and reshaping it in Databricks and validating temporal coverage for Spotfire.</li>
+                  <li>Automated PDF-to-Excel extraction using Python and Databricks AI-powered OCR, reducing document processing time from 60 to 15 minutes (75%) and eliminating repetitive manual spreadsheet formatting.</li>
+                  <li>Developed a Python and SQLite knowledge exploration platform with an interactive dashboard to index 555,000+ files (1.8 TB) across 43,000+ folders, enabling file discovery, duplicate detection, and metadata analysis.</li>
                 </ul>
-                <div class="tech-badges"><span>Python</span><span>SQL</span><span>SQLite</span><span>Plotly Dash</span><span>Databricks</span><span>Aspen IP.21</span><span>ETL Workflows</span></div>
+                <div class="tech-badges"><span>Python</span><span>SQL</span><span>SQLite</span><span>PostgreSQL</span><span>Databricks</span><span>Spotfire</span></div>
               </div>
             </article>
 
-            <!-- TECHNICAL ROLE 2: set the company-two logo in script.js. -->
             <article class="entry">
-              <div class="entry-logo" data-company-logo="company-two" aria-label="Memorial University logo"><span>MUN</span></div>
+              <div class="entry-logo"><img src="assets/images/logos/munlogo.webp" alt="Memorial University logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
@@ -179,17 +183,15 @@
                   <p class="entry-date">Jan 2026 – Apr 2026</p>
                 </header>
                 <ul class="entry-points">
-                  <li>Delivered hands-on STEM workshops to 100+ students aged 5–18, teaching Python programming and Arduino integration.</li>
-                  <li>Adapted programming and hardware concepts to different skill levels, and diagnosed software, wiring, and hardware issues during activities.</li>
-                  <li>Worked with fellow mentors to prepare and deliver workshops.</li>
+                  <li>Taught Python and Arduino in STEM workshops to 100+ students aged 5–18 with varied technical backgrounds.</li>
+                  <li>Adapted activities to skill levels and troubleshot software, wiring, and hardware issues alongside fellow mentors.</li>
                 </ul>
                 <div class="tech-badges"><span>Python</span><span>Arduino</span><span>STEM Education</span></div>
               </div>
             </article>
 
-            <!-- TECHNICAL ROLE 3: set the company-three logo in script.js. -->
             <article class="entry">
-              <div class="entry-logo" data-company-logo="company-three" aria-label="Verafin logo"><span>Verafin</span></div>
+              <div class="entry-logo"><img src="assets/images/logos/verafinlogo.webp" alt="Verafin logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
@@ -207,24 +209,23 @@
               </div>
             </article>
 
-            <!-- EDIT STUDENT DESIGN TEAM: set the paradigm logo in script.js. -->
             <h3 class="group-label">Student design team</h3>
             <article class="entry">
-              <div class="entry-logo" data-company-logo="paradigm" aria-label="Paradigm Engineering logo"><span>PE</span></div>
+              <div class="entry-logo"><img src="assets/images/logos/paradigmlogo.png" alt="Paradigm Engineering logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
-                    <h3>Firmware/Software Team Member</h3>
+                    <h3>Firmware Team Member</h3>
                     <p class="entry-org">Paradigm Engineering</p>
                   </div>
                   <p class="entry-date">Sep 2025 – Present</p>
                 </header>
                 <ul class="entry-points">
-                  <li>Developed embedded C braking firmware for an STM32-based autonomous racing kart competing in the 2026 Autonomous Karting Series.</li>
-                  <li>Implemented PWM-based actuator control and coordinated firmware testing to debug brake responses and improve reliability.</li>
-                  <li>Collaborated with the software team through Git and GitHub for version control, code reviews, and iterative development.</li>
+                  <li>Developed a C++ I2C driver for the MMC5983MA magnetometer using the STM32 HAL, with product-ID checking, error handling, and conversion of 18-bit readings to milligauss; bench-tested on a NUCLEO-G474RE and diagnosed an I2C wiring fault with a bus scan and idle-line check.</li>
+                  <li>Set up a C++ firmware architecture for an ARM Cortex-M4 STM32G474 microcontroller that keeps team code separate from STM32CubeMX-generated C code, verified that code regeneration preserves it, and wrote the team’s guide to adding C++ modules.</li>
+                  <li>Developed embedded C braking firmware on an STM32 microcontroller, receiving UART commands from a Jetson AGX Orin and driving a braking actuator via PWM on an autonomous racing kart (2026 Autonomous Karting Series).</li>
                 </ul>
-                <div class="tech-badges"><span>C</span><span>STM32</span><span>PWM</span><span>Git</span><span>GitHub</span></div>
+                <div class="tech-badges"><span>C</span><span>C++</span><span>STM32</span><span>I2C</span><span>UART</span><span>PWM</span></div>
               </div>
             </article>
 
@@ -236,7 +237,7 @@
                 </svg>
               </summary>
               <article class="entry">
-                <div class="entry-logo" data-company-logo="sport-chek" aria-label="Sport Chek logo"><span>SC</span></div>
+                <div class="entry-logo"><img src="assets/images/logos/sportchek.webp" alt="Sport Chek logo" loading="lazy" /></div>
                 <div class="entry-body">
                   <header class="entry-head">
                     <div>
@@ -283,27 +284,27 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 10 5-10 5L2 7z" /><path d="m2 12 10 5 10-5" /><path d="m2 17 10 5 10-5" /></svg>
                 <span>Frameworks &amp; Libraries</span>
               </h3>
-              <ul class="skill-tags" aria-label="Frameworks &amp; Libraries"><li><img class="skill-logo" src="assets/images/skills/pytorch.svg" width="18" height="18" alt="" loading="lazy" /><span>PyTorch</span></li><li><img class="skill-logo" src="assets/images/skills/pandas.svg" width="18" height="18" alt="" loading="lazy" /><span>Pandas</span></li><li><img class="skill-logo" src="assets/images/skills/scikitlearn.svg" width="18" height="18" alt="" loading="lazy" /><span>Scikit-learn</span></li><li><img class="skill-logo" src="assets/images/skills/matplotlib.svg" width="18" height="18" alt="" loading="lazy" /><span>Matplotlib</span></li></ul>
+              <ul class="skill-tags" aria-label="Frameworks &amp; Libraries"><li><img class="skill-logo" src="assets/images/skills/pytorch.svg" width="18" height="18" alt="" loading="lazy" /><span>PyTorch</span></li><li><img class="skill-logo" src="assets/images/skills/pandas.svg" width="18" height="18" alt="" loading="lazy" /><span>Pandas</span></li><li><img class="skill-logo" src="assets/images/skills/numpy.svg" width="18" height="18" alt="" loading="lazy" /><span>NumPy</span></li><li><img class="skill-logo" src="assets/images/skills/scikitlearn.svg" width="18" height="18" alt="" loading="lazy" /><span>Scikit-learn</span></li><li><img class="skill-logo" src="assets/images/skills/matplotlib.svg" width="18" height="18" alt="" loading="lazy" /><span>Matplotlib</span></li></ul>
             </article>
             <article class="skill-group">
               <h3>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2" /><rect x="9" y="9" width="6" height="6" rx="1" /><path d="M9 1v4M15 1v4M9 19v4M15 19v4M1 9h4M1 15h4M19 9h4M19 15h4" /></svg>
                 <span>Hardware &amp; Embedded</span>
               </h3>
-              <ul class="skill-tags" aria-label="Hardware &amp; Embedded Systems"><li><img class="skill-logo" src="assets/images/skills/stmicroelectronics.svg" width="18" height="18" alt="" loading="lazy" /><span>STM32</span></li><li><img class="skill-logo" src="assets/images/skills/arduino.svg" width="18" height="18" alt="" loading="lazy" /><span>Arduino</span></li><li><img class="skill-logo" src="assets/images/skills/raspberrypi.svg" width="18" height="18" alt="" loading="lazy" /><span>Raspberry Pi</span></li><li><img class="skill-logo" src="assets/images/skills/espressif.svg" width="18" height="18" alt="" loading="lazy" /><span>ESP32</span></li><li><img class="skill-logo" src="assets/images/skills/matlab.svg" width="18" height="18" alt="" loading="lazy" /><span>MATLAB</span></li><li><img class="skill-logo" src="assets/images/skills/simulink.png" width="18" height="18" alt="" loading="lazy" /><span>Simulink</span></li><li><img class="skill-logo" src="assets/images/skills/pspice.png" width="18" height="18" alt="" loading="lazy" /><span>PSpice</span></li></ul>
+              <ul class="skill-tags" aria-label="Hardware &amp; Embedded Systems"><li><img class="skill-logo" src="assets/images/skills/stmicroelectronics.svg" width="18" height="18" alt="" loading="lazy" /><span>STM32</span></li><li><img class="skill-logo" src="assets/images/skills/i2c.svg" width="18" height="18" alt="" loading="lazy" /><span>I2C</span></li><li><img class="skill-logo" src="assets/images/skills/uart.svg" width="18" height="18" alt="" loading="lazy" /><span>UART</span></li><li><img class="skill-logo" src="assets/images/skills/pwm.svg" width="18" height="18" alt="" loading="lazy" /><span>PWM</span></li><li><img class="skill-logo" src="assets/images/skills/arduino.svg" width="18" height="18" alt="" loading="lazy" /><span>Arduino</span></li><li><img class="skill-logo" src="assets/images/skills/raspberrypi.svg" width="18" height="18" alt="" loading="lazy" /><span>Raspberry Pi</span></li><li><img class="skill-logo" src="assets/images/skills/matlab.svg" width="18" height="18" alt="" loading="lazy" /><span>MATLAB</span></li><li><img class="skill-logo" src="assets/images/skills/simulink.png" width="18" height="18" alt="" loading="lazy" /><span>Simulink</span></li><li><img class="skill-logo" src="assets/images/skills/pspice.png" width="18" height="18" alt="" loading="lazy" /><span>PSpice</span></li></ul>
             </article>
             <article class="skill-group">
               <h3>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z" /></svg>
                 <span>Developer Tools</span>
               </h3>
-              <ul class="skill-tags" aria-label="Developer Tools"><li><img class="skill-logo" src="assets/images/skills/git.svg" width="18" height="18" alt="" loading="lazy" /><span>Git (GitHub, GitLab)</span></li><li><img class="skill-logo" src="assets/images/skills/linux.svg" width="18" height="18" alt="" loading="lazy" /><span>Linux</span></li><li><img class="skill-logo" src="assets/images/skills/aws.svg" width="18" height="18" alt="" loading="lazy" /><span>AWS</span></li><li><img class="skill-logo" src="assets/images/skills/claude.svg" width="18" height="18" alt="" loading="lazy" /><span>Claude Code</span></li><li><img class="skill-logo" src="assets/images/skills/openai.svg" width="18" height="18" alt="" loading="lazy" /><span>OpenAI Codex</span></li></ul>
+              <ul class="skill-tags" aria-label="Developer Tools"><li><img class="skill-logo" src="assets/images/skills/git.svg" width="18" height="18" alt="" loading="lazy" /><span>Git (GitHub, GitLab)</span></li><li><img class="skill-logo" src="assets/images/skills/linux.png" width="18" height="18" alt="" loading="lazy" /><span>Linux</span></li><li><img class="skill-logo" src="assets/images/skills/aws.svg" width="18" height="18" alt="" loading="lazy" /><span>AWS (Cloud Practitioner coursework)</span></li><li><img class="skill-logo" src="assets/images/skills/claude.svg" width="18" height="18" alt="" loading="lazy" /><span>Claude Code</span></li><li><img class="skill-logo" src="assets/images/skills/openai.svg" width="18" height="18" alt="" loading="lazy" /><span>OpenAI Codex</span></li></ul>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- EDIT PROJECTS: titles, summaries and tags are here. Image and GitHub paths go in script.js. -->
+      <!-- EDIT PROJECTS: titles, summaries, tags, images, and GitHub links are all here. -->
       <section id="projects" class="section">
         <div class="wrap">
           <div class="section-head">
@@ -313,27 +314,13 @@
           <div class="projects">
             <!-- PROJECT SENSOR -->
             <article class="project">
-              <div class="project-media"><div class="project-image-placeholder" data-image-placeholder="sensor">Project image</div><img class="project-image" data-project-image="sensor" alt="Chart of sensor readings with anomalies flagged" hidden /></div>
+              <div class="project-media"><img class="project-image" data-project-image="sensor" src="assets/images/projects/sensor.png" alt="Chart of sensor readings with anomalies flagged" loading="lazy" /></div>
               <p class="project-meta"><span class="project-index">01</span></p>
               <h3>Sensor Anomaly Detection</h3>
-              <p class="project-description">An embedded anomaly detection system using Arduino to monitor sensor data in real time, with Python and machine learning for detecting unusual readings.</p>
-              <div class="tech-badges"><span>Python</span><span>Arduino</span><span>Pandas</span><span>PyTorch</span><span>Matplotlib</span><span>Scikit-learn</span></div>
-              <div class="project-links" data-project-links="sensor">
-                <a class="github-project-link" href="https://github.com/uriel-chilaka/sesnsor-anomaly-detection" target="_blank" rel="noopener noreferrer" aria-label="Sensor Anomaly Detection code on GitHub">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" /></svg><span>View code</span>
-                </a>
-              </div>
-            </article>
-
-            <!-- PROJECT STUDY -->
-            <article class="project">
-              <div class="project-media"><div class="project-image-placeholder" data-image-placeholder="study">Project image</div><img class="project-image" data-project-image="study" alt="AI Study Planner application showing assignment and study timer controls" hidden /></div>
-              <p class="project-meta"><span class="project-index">02</span><span class="project-pill award">Verafin Innovation nominee</span></p>
-              <h3>Study Planner</h3>
-              <p class="project-description">An AI-assisted study planner with automated scheduling, progress tracking, and reminders through an Arduino-powered OLED display. Integrated a rotary dial and button for interactive input, and used the Engineering Design Process to test and refine the system. Selected as a Top Project Nominee for the Verafin Innovation Competition.</p>
-              <div class="tech-badges"><span>Python</span><span>Tkinter</span><span>Arduino</span></div>
-              <div class="project-links" data-project-links="study">
-                <a class="github-project-link" href="https://github.com/uriel-chilaka/Engineering1020FinalProject" target="_blank" rel="noopener noreferrer" aria-label="Study Planner code on GitHub">
+              <p class="project-description">An end-to-end sensor pipeline pairing Arduino-based temperature, light, and sound data collection with Python preprocessing and model inference. A PyTorch autoencoder normalizes sensor data, scores readings by reconstruction error, and flags anomalies in real time, with Pandas and Matplotlib used for data handling and visualization of sensor behavior.</p>
+              <div class="tech-badges"><span>Python</span><span>Arduino</span><span>PyTorch</span><span>Pandas</span><span>Matplotlib</span><span>Scikit-learn</span></div>
+              <div class="project-links">
+                <a class="github-project-link" href="https://github.com/uriel-chilaka/sensor-anomaly-detection" target="_blank" rel="noopener noreferrer" aria-label="Sensor Anomaly Detection code on GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" /></svg><span>View code</span>
                 </a>
               </div>
@@ -341,37 +328,36 @@
 
             <!-- PROJECT NBA -->
             <article class="project">
-              <div class="project-media"><div class="project-image-placeholder" data-image-placeholder="nba">Project image</div><img class="project-image" data-project-image="nba" alt="HoopInsight project image" hidden /></div>
-              <p class="project-meta"><span class="project-index">03</span><span class="project-pill">In progress</span></p>
+              <div class="project-media"><img class="project-image" data-project-image="nba" src="assets/images/projects/nba-logo.webp" alt="HoopInsight project image" loading="lazy" /></div>
+              <p class="project-meta"><span class="project-index">02</span></p>
               <h3>HoopInsight</h3>
-              <p class="project-description">A basketball analytics project exploring statistically similar NBA players and the features behind each comparison.</p>
-              <div class="tech-badges"><span>Python</span><span>Data Analysis</span><span>Machine Learning</span></div>
-              <!-- The link button stays hidden until a GitHub URL is set in script.js. -->
-              <div class="project-links" data-project-links="nba">
-                <button class="github-project-link" disabled aria-label="HoopInsight repository to be added">
+              <p class="project-description">An NBA player-similarity engine in Python that compares 375 players on 17 per-100-possession scoring, playmaking, usage, and shot-profile features across 5 equally weighted categories. A reproducible data pipeline with SHA-256-verified snapshots and cross-source validation of all 81 traded players ranks matches by percentile similarity across 70,125 player pairs in an interactive web app.</p>
+              <div class="tech-badges"><span>Python</span><span>pandas</span><span>NumPy</span><span>Streamlit</span></div>
+              <div class="project-links">
+                <a class="github-project-link" href="https://github.com/uriel-chilaka/HoopInsight" target="_blank" rel="noopener noreferrer" aria-label="HoopInsight code on GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" /></svg><span>View code</span>
-                </button>
+                </a>
               </div>
             </article>
 
-            <!-- PROJECT RAG -->
+            <!-- PROJECT STUDY -->
             <article class="project">
-              <div class="project-media"><div class="project-image-placeholder" data-image-placeholder="rag">Project image</div><img class="project-image" data-project-image="rag" alt="Document and chat illustration representing Cortex" hidden /></div>
-              <p class="project-meta"><span class="project-index">04</span><span class="project-pill">In progress</span></p>
-              <h3>Cortex</h3>
-              <p class="project-description">An assistant for querying engineering documents using retrieval-augmented generation. I’m working toward answers grounded in source documents, with citations.</p>
-              <div class="tech-badges"><span>Python</span><span>RAG</span><span>Vector Search</span></div>
-              <div class="project-links" data-project-links="rag">
-                <button class="github-project-link" disabled aria-label="Cortex repository to be added">
+              <div class="project-media"><img class="project-image" data-project-image="study" src="assets/images/projects/study-planner.jpeg" alt="AI Study Planner application showing assignment and study timer controls" loading="lazy" /></div>
+              <p class="project-meta"><span class="project-index">03</span><span class="project-pill award">Verafin Innovation nominee</span></p>
+              <h3>Study Planner</h3>
+              <p class="project-description">An AI-assisted study planner with automated scheduling, progress tracking, and reminders through an Arduino-powered OLED display. Integrated a rotary dial and button for interactive input, and used the Engineering Design Process to test and refine the system. Selected as a Top Project Nominee for the Verafin Innovation Competition.</p>
+              <div class="tech-badges"><span>Python</span><span>Tkinter</span><span>Arduino</span></div>
+              <div class="project-links">
+                <a class="github-project-link" href="https://github.com/uriel-chilaka/Engineering1020FinalProject" target="_blank" rel="noopener noreferrer" aria-label="Study Planner code on GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" /></svg><span>View code</span>
-                </button>
+                </a>
               </div>
             </article>
 
             <!-- PROJECT WIND -->
             <article class="project">
-              <div class="project-media"><div class="project-image-placeholder" data-image-placeholder="wind">Project image</div><img class="project-image" data-project-image="wind" alt="Wind turbine prototype beside its test fan" hidden /><img class="turbine-detail" src="assets/images/projects/turbine-detail.png" alt="Front view of the wind turbine blades and support" loading="lazy" /></div>
-              <p class="project-meta"><span class="project-index">05</span></p>
+              <div class="project-media"><img class="project-image" data-project-image="wind" src="assets/images/projects/turbine.png" alt="Wind turbine prototype beside its test fan" loading="lazy" /><img class="turbine-detail" src="assets/images/projects/turbine-detail.png" alt="Front view of the wind turbine blades and support" loading="lazy" /></div>
+              <p class="project-meta"><span class="project-index">04</span></p>
               <h3>Wind Turbine Prototype</h3>
               <p class="project-description">Designed and fabricated a small-scale wind turbine prototype using Onshape CAD models and 3D-printed components.</p>
               <div class="tech-badges"><span>Onshape</span><span>Bambu Studio</span><span>3D Printing</span></div>
@@ -379,16 +365,25 @@
 
             <!-- PROJECT PORTFOLIO -->
             <article class="project">
-              <div class="project-media"><div class="project-image-placeholder" data-image-placeholder="portfolio">Project image</div><img class="project-image" data-project-image="portfolio" alt="Screenshot of the portfolio homepage" hidden /></div>
-              <p class="project-meta"><span class="project-index">06</span></p>
+              <div class="project-media"><img class="project-image" data-project-image="portfolio" src="assets/images/projects/portfolio-site.jpg" alt="Screenshot of the portfolio homepage" loading="lazy" /></div>
+              <p class="project-meta"><span class="project-index">05</span></p>
               <h3>Portfolio Website</h3>
-              <p class="project-description">My personal website showcasing my engineering experience, projects, education, and community involvement. Built with HTML, Tailwind CSS, and JavaScript, with a responsive layout and a contact form.</p>
-              <div class="tech-badges"><span>HTML</span><span>Tailwind CSS</span><span>JavaScript</span></div>
-              <div class="project-links" data-project-links="portfolio">
+              <p class="project-description">My personal website showcasing my engineering experience, projects, education, and community involvement. Built with HTML, CSS, and JavaScript, with a responsive layout and a contact form.</p>
+              <div class="tech-badges"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+              <div class="project-links">
                 <a class="github-project-link" href="https://github.com/uriel-chilaka/UrielPortfolio" target="_blank" rel="noopener noreferrer" aria-label="Portfolio Website code on GitHub">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" /></svg><span>View code</span>
                 </a>
               </div>
+            </article>
+
+            <!-- PROJECT RAG -->
+            <article class="project">
+              <div class="project-media"><img class="project-image" data-project-image="rag" src="assets/images/projects/rag-assistant.svg" alt="Document and chat illustration representing Cortex" loading="lazy" /></div>
+              <p class="project-meta"><span class="project-index">06</span><span class="project-pill">In progress</span></p>
+              <h3>Cortex</h3>
+              <p class="project-description">An assistant for querying engineering documents using retrieval-augmented generation. I’m working toward answers grounded in source documents, with citations.</p>
+              <div class="tech-badges"><span>Python</span><span>RAG</span><span>Vector Search</span></div>
             </article>
           </div>
         </div>
@@ -402,37 +397,45 @@
           </div>
           <div class="entries">
             <article class="entry">
-              <div class="entry-logo" data-company-logo="education-mun" aria-label="Memorial University logo"><span>MUN</span></div>
+              <div class="entry-logo"><img src="assets/images/logos/munlogo.webp" alt="Memorial University logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
                     <h3>Bachelor of Engineering, Computer Engineering</h3>
                     <p class="entry-org">Memorial University of Newfoundland &amp; Labrador</p>
                   </div>
-                  <p class="entry-date">Sep 2024 – Present</p>
+                  <p class="entry-date">Sep 2024 – May 2029</p>
                 </header>
-                <p class="entry-text"><strong>Relevant coursework:</strong> Data Structures, C++, Microprocessors, Digital Logic, and Discrete Mathematics.</p>
+                <p class="entry-text"><strong>Relevant coursework:</strong> Software Design, Data Structures, Algorithms and Complexity, Discrete Math, Microprocessors, Digital Logic, Control Systems I, and Systems and Signals.</p>
+                <p class="entry-text"><strong>Awards:</strong> Brown’s Scholarship ($10,000), Verafin Inc. Computer Engineering Scholarship ($3,000), TCP Scholarship ($2,500), and MUN Entrance Scholarship ($2,000).</p>
               </div>
             </article>
 
             <h3 class="group-label">Certifications</h3>
             <div class="cert-grid">
-              <!-- EDIT CERTIFICATION ONE: image and credential URL go in script.js. -->
+              <!-- AWS course completion certificate. The PDF is hosted on the site because AWS gives no verification link. -->
               <article class="cert">
-                <div class="cert-media"><span data-cert-placeholder="one" hidden>Certificate</span><img data-cert-image="one" src="assets/images/logos/AIBICert.png" alt="Databricks AI/BI for Data Analytics badge" /></div>
+                <div class="cert-media"><img src="assets/images/skills/aws.svg" alt="AWS logo" style="padding: 18px" /></div>
+                <div>
+                  <h3>AWS Cloud Practitioner Essentials</h3>
+                  <p class="entry-org">AWS Training &amp; Certification · Nov 2026</p>
+                  <a class="credential-slot" href="assets/documents/AWS_Cloud_Practitioner_Essentials_Certificate.pdf" target="_blank" rel="noopener">View certificate ↗</a>
+                </div>
+              </article>
+              <article class="cert">
+                <div class="cert-media"><img src="assets/images/logos/AIBICert.png" alt="Databricks AI/BI for Data Analytics badge" /></div>
                 <div>
                   <h3>AI/BI for Data Analytics</h3>
                   <p class="entry-org">Databricks · Sep 2026</p>
-                  <span class="credential-slot" data-cert-link="one">Credential link to be added</span>
+                  <a class="credential-slot" href="https://credentials.databricks.com/10c50a25-887a-4ee0-a0b4-b87e568760d1" target="_blank" rel="noopener noreferrer">View credential ↗</a>
                 </div>
               </article>
-              <!-- EDIT CERTIFICATION TWO: image and credential URL go in script.js. -->
               <article class="cert">
-                <div class="cert-media"><span data-cert-placeholder="two" hidden>Certificate</span><img data-cert-image="two" src="assets/images/logos/claudecode.jpg" alt="Anthropic Claude Code in Action certificate" /></div>
+                <div class="cert-media"><img src="assets/images/logos/claudecode.jpg" alt="Anthropic Claude Code in Action certificate" /></div>
                 <div>
                   <h3>Claude Code in Action</h3>
                   <p class="entry-org">Anthropic · May 2026</p>
-                  <span class="credential-slot" data-cert-link="two">Credential link to be added</span>
+                  <a class="credential-slot" href="https://verify.skilljar.com/c/u4urhf2nc6e2" target="_blank" rel="noopener noreferrer">View credential ↗</a>
                 </div>
               </article>
             </div>
@@ -447,7 +450,6 @@
             <h2>Volunteering</h2>
           </div>
           <div class="entries">
-            <!-- FIRST VOLUNTEER ROLE: team photograph. Set volunteerTeamImage in script.js. -->
             <article class="entry entry-feature">
               <div class="entry-body">
                 <header class="entry-head">
@@ -462,14 +464,13 @@
                 </p>
               </div>
               <div class="team-photo-slot">
-                <div class="team-photo-placeholder" id="team-photo-placeholder" hidden>Team photograph</div>
                 <!-- EDIT ALT TEXT to describe your actual team picture. -->
-                <img id="volunteer-team-photo" src="assets/images/volunteering/ARGreenTeam.jpg" alt="AR Green Team members posing on the St. John’s waterfront beside bags of collected litter after a cleanup" class="team-photo" />
+                <img src="assets/images/volunteering/ARGreenTeam.jpg" alt="AR Green Team members posing on the St. John’s waterfront beside bags of collected litter after a cleanup" class="team-photo" />
               </div>
             </article>
 
             <article class="entry">
-              <div class="entry-logo" data-company-logo="volunteer-two" aria-label="NLBA logo"><span>NLBA</span></div>
+              <div class="entry-logo"><img src="assets/images/volunteering/NLBALogo.webp" alt="NLBA logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
@@ -484,9 +485,8 @@
               </div>
             </article>
 
-            <!-- THIRD VOLUNTEER ROLE: set the volunteer-three logo in script.js. -->
             <article class="entry">
-              <div class="entry-logo" data-company-logo="volunteer-three" aria-label="Special Olympics Newfoundland and Labrador logo"><span>SONL</span></div>
+              <div class="entry-logo"><img src="assets/images/volunteering/specialolympicsnl.jpg" alt="Special Olympics Newfoundland and Labrador logo" loading="lazy" /></div>
               <div class="entry-body">
                 <header class="entry-head">
                   <div>
@@ -504,7 +504,7 @@
         </div>
       </section>
 
-      <!-- CONTACT FORM: connected to your Formspree endpoint. Email is configured in script.js. -->
+      <!-- CONTACT FORM: submits to Formspree (handled in script.js). -->
       <section id="contact" class="section contact">
         <div class="wrap">
           <div class="section-head">
@@ -517,7 +517,21 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 6 9 7 9-7" /></svg>
                 <div>
                   <h3>Email</h3>
-                  <p id="contact-email"><a href="mailto:uchilaka@mun.ca">uchilaka@mun.ca</a></p>
+                  <p><a href="mailto:uchilaka@mun.ca">uchilaka@mun.ca</a></p>
+                </div>
+              </li>
+              <li class="contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.3-4.3-2.2-6-2.6M15 22v-3.4a3 3 0 0 0-.8-2.3c2.7-.3 5.5-1.3 5.5-6A4.7 4.7 0 0 0 18.4 7a4.3 4.3 0 0 0-.1-3.3S17.2 3.4 15 5a12.5 12.5 0 0 0-6 0C6.8 3.4 5.7 3.7 5.7 3.7A4.3 4.3 0 0 0 5.6 7a4.7 4.7 0 0 0-1.3 3.3c0 4.7 2.8 5.7 5.5 6A3 3 0 0 0 9 18.6V22" /></svg>
+                <div>
+                  <h3>GitHub</h3>
+                  <p><a href="https://github.com/uriel-chilaka" target="_blank" rel="noopener noreferrer">github.com/uriel-chilaka</a></p>
+                </div>
+              </li>
+              <li class="contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="4" height="12" rx=".5" /><circle cx="5" cy="4" r="2" /><path d="M11 21V9h4v2c1-3 6-3 6 2v8h-4v-7c0-2-2-2-2 0v7z" /></svg>
+                <div>
+                  <h3>LinkedIn</h3>
+                  <p><a href="https://www.linkedin.com/in/urielchilaka/" target="_blank" rel="noopener noreferrer">linkedin.com/in/urielchilaka</a></p>
                 </div>
               </li>
               <li class="contact-item">
@@ -550,12 +564,10 @@
     <footer class="footer">
       <div class="wrap footer-row">
         <p>Uriel Chilaka · Computer Engineering Student @ MUN</p>
+        <p><a href="https://github.com/uriel-chilaka" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/urielchilaka/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
         <p>© <span id="year">2026</span> Uriel Chilaka</p>
       </div>
     </footer>
-    <div class="toast" id="toast" role="status" hidden></div>
     <script src="script.js" defer></script>
   </body>
 </html>
-
-</body></html>

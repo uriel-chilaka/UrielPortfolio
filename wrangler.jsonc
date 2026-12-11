@@ -4,5 +4,7 @@
   "compatibility_date": "2025-06-01",
   "assets": {
     "directory": "."
-  }
+  },
+  // Needed for preview builds of non-production branches.
+  "previews": {}
 }
